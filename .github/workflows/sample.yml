@@ -7,7 +7,7 @@ on:
 permissions: {}
 jobs:
   sample:
-    name: synthetic-result
+    name: alternate-result
     if: github.head_ref != 'fixture/skip'
     runs-on: ubuntu-latest
     timeout-minutes: 1
