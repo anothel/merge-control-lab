@@ -1,0 +1,17 @@
+name: Synthetic check
+on:
+  push:
+    branches: [checks-base]
+  pull_request:
+    branches: [checks-base]
+permissions: {}
+jobs:
+  sample:
+    name: synthetic-result
+    if: github.head_ref != 'fixture/skip'
+    runs-on: ubuntu-latest
+    timeout-minutes: 1
+    steps:
+      - run: echo "Synthetic fixture"
+      - if: github.head_ref == 'fixture/fail'
+        run: exit 1
