@@ -12,6 +12,6 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 1
     steps:
-      - run: echo "Synthetic fixture"
+      - run: echo "Revised synthetic fixture"
       - if: github.head_ref == 'fixture/fail'
         run: exit 1
